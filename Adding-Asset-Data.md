@@ -1,4 +1,6 @@
-OGA™Hub provides you, the developer the ability to upload additional assets for general usage in game projects.  The original asset is uploaded for the intent of being used in games as well as being used as the asset that is minted onto the blockchain when the time comes.  In the example of minting, the original asset contains a file or multiple files via NFT+ format such as a GLTF 3D model file with textures.  Once minted, this model file is permanently on the blockchain, and it can no longer be changed.
+OGA™Hub provides you, the developer the ability to upload additional assets for general usage in game projects.
+
+The original asset is uploaded for the intent of being used in games as well as being used as the asset that is minted onto the blockchain when the time comes.  In the example of minting, the original asset contains a file or multiple files via NFT+ format such as a GLTF 3D model file with textures.  Once minted, this model file is permanently on the blockchain, and it can no longer be changed.
 
 However as time marches on, developers change, publishers change, game engines change, and data formats change.  New sequels of games could be developed by new studios using updated game engines using the latest data file formats.  It is not possible to change the original asset on the blockchain since that would defeat the purpose of genuine token ownership by players.  What can be done instead is to leverage OGA™Hub and ogalib as a data transmission solution to transfer additional assets that are relevant to the originally minted asset.
 
