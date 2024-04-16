@@ -16,4 +16,15 @@ The documentation page for [/AddAssetData](https://ogahub.com/API/Docs/AddAssetD
 * a parent asset ID
 * a name for the additional asset
 
-Try an example right now.  Here is a link to download a [3D version of a Plague Doctor](https://github.com/One-Earth-Rising/ogalib/raw/main/PrimeDemo/data/Asset/Rhino.glb).
+Try an example right now.  Here is a link to download a [3D version of a Plague Doctor](https://github.com/One-Earth-Rising/ogalib/raw/main/PrimeDemo/data/Asset/Rhino.glb).  The original Plague Doctor is a 2D skeletal animated character used in two games named SkullPirates and Plague Road Rebirth.
+
+![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/4d83dbf6-07dd-41d1-a0eb-ecbc11994d1d)
+The original blockchain-minted asset as a 2D character in a retro, side-scrolling brawler game.
+
+![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/3e91412e-476d-4dbb-ba9f-7295e3b926cb)
+The new 3D model that can be used in games that are generally rendered in 3D.
+
+In this example, we are uploading a 3D model version of a Plague Doctor.
+
+
+
