@@ -36,9 +36,11 @@ Next, drag-and-drop the PlagueDoctor3D.glb file into the drop zone, and specify 
 
 ![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/01b1f582-6123-4f21-8384-673846e9281f)
 
+Example output:
 
+![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/a4c97c3d-d55f-4326-bd78-959eadee4a46)
 
-
+If successfully added, the added asset ID file of the 3D model will be returned in the output.  This ID value can be entered directly into [/GetAssetInfo](https://ogahub.com/API/Docs/GetAssetInfo/v1/) API call, and this asset will be available in the original asset's [/GetAssetDataManifest](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) API call when accessed through the developer's account.
 
 
 
