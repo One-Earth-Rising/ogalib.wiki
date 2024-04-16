@@ -16,3 +16,4 @@ The documentation page for [/AddAssetData](https://ogahub.com/API/Docs/AddAssetD
 * a parent asset ID
 * a name for the additional asset
 
+Try an example right now.  Here is a link to download a [3D version of a Plague Doctor](https://github.com/One-Earth-Rising/ogalib/raw/main/PrimeDemo/data/Asset/Rhino.glb).
