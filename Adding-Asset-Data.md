@@ -7,4 +7,4 @@ Take for example a 3D model asset in FBX format with a specific amount of triang
 
 ![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/116cc294-a180-48a9-8d9d-69aad9ca66d5)
 
-This article is not about Mesh Shaders, but rather that the acknowledgement that data formats will change over a period of time, and there needs to be a solution to the fact that original assets minted onto the blockchain must be "updated".  
+This article is not about Mesh Shaders, but rather that the acknowledgement that data formats will change over a period of time, and there needs to be a solution to the fact that original assets minted onto the blockchain must be "updated".  As mentioned in [[OGA™Hub Asset Processing]], the OGA™Hub servers will begin processing assets uploaded by developers so that individual and targeted asset formats will be available upon request.
