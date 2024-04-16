@@ -19,12 +19,22 @@ The documentation page for [/AddAssetData](https://ogahub.com/API/Docs/AddAssetD
 Try an example right now.  Here is a link to download a [3D version of a Plague Doctor](https://github.com/One-Earth-Rising/ogalib/raw/main/PrimeDemo/data/Asset/Rhino.glb).  The original Plague Doctor is a 2D skeletal animated character used in two games named SkullPirates and Plague Road Rebirth.
 
 ![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/4d83dbf6-07dd-41d1-a0eb-ecbc11994d1d)
-The original blockchain-minted asset as a 2D character in a retro, side-scrolling brawler game.
+
+_The original blockchain-minted asset as a 2D character in a retro, side-scrolling brawler game._
 
 ![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/3e91412e-476d-4dbb-ba9f-7295e3b926cb)
-The new 3D model that can be used in games that are generally rendered in 3D.
 
-In this example, we are uploading a 3D model version of a Plague Doctor.
+_The new 3D model that can be used in games that are generally rendered in 3D._
+
+In this example, we are uploading a 3D model version of a Plague Doctor.  With the PlagueDoctor3D.glb file downloaded, proceed to the [/AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) API call.  This API call requires authorization, so make sure that you've signed-in with your OGA™Hub developer account.  This means the additional asset is controlled and linked to your own account, and it will not affect the original developer's asset or account data.
+
+Next, drag-and-drop the PlagueDoctor3D.glb file into the drop zone, and specify parentId = 1, and name = "3DVersion".  Then hit the Submit button.  You should see a response in the output field below.
+
+![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/01b1f582-6123-4f21-8384-673846e9281f)
+
+
+
+
 
 
 
