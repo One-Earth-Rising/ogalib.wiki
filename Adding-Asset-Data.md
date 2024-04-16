@@ -1,4 +1,4 @@
-OGA™Hub provides you, the developer the ability to upload additional assets for general usage in game projects.
+OGA™Hub provides you, the developer, the ability to upload additional assets for general usage in game projects.
 
 The original asset is uploaded for the intent of being used in games as well as being used as the asset that is minted onto the blockchain when the time comes.  In the example of minting, the original asset contains a file or multiple files via NFT+ format such as a GLTF 3D model file with textures.  Once minted, this model file is permanently on the blockchain, and it can no longer be changed.
 
