@@ -28,6 +28,8 @@ _The new 3D model that can be used in games that are generally rendered in 3D._
 
 In this example, we are uploading a 3D model version of a Plague Doctor.  With the PlagueDoctor3D.glb file downloaded, proceed to the [/AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) API call.  This API call requires authorization, so make sure that you've signed-in with your OGA™Hub developer account.  This means the additional asset is controlled and linked to your own account, and it will not affect the original developer's asset or account data.
 
+![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/d038b45a-6617-4f0b-8c88-6a527302e8b5)
+
 Next, drag-and-drop the PlagueDoctor3D.glb file into the drop zone, and specify parentId = 1, and name = "3DVersion".  Then hit the Submit button.  You should see a response in the output field below.
 
 ![image](https://github.com/One-Earth-Rising/ogalib/assets/151403/01b1f582-6123-4f21-8384-673846e9281f)
