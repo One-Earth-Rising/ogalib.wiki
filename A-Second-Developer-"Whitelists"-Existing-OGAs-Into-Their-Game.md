@@ -55,7 +55,7 @@ At this point the scenario is solved.  The code in Developer 2's fighting game c
 
 Even though an asset's data manifest can be queried via the [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) call, it is more practical to query the data manifest when a player's wallet contents are queried.  The [/GetPlayerWalletContent/v1/](https://ogahub.com/API/Docs/GetPlayerWalletContent/v1/) API call allows for parameters to download the metadata of the OGA™ as well as the added asset data manifest.  Inside this data manifest will be a reference to the XML file in this example.
 
-![image](https://github.com/user-attachments/assets/610dc890-68f6-4911-a2f9-999419af0959)
+![image](https://github.com/user-attachments/assets/86324cff-b3a5-48ba-9a04-62093196bece)
 
 Enter the following information to query a player's wallet along with OGA™ metadata and the added asset data manifest.
 * playerAccountId: 21448
