@@ -31,7 +31,7 @@ To recap briefly, [AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) i
 
 With the above XML file saved, visit the [/AddAssetData/v1/](https://ogahub.com/API/Docs/AddAssetData/v1/) API doc page.
 
-![image](https://github.com/user-attachments/assets/2d5b8535-c150-4b4a-a5e4-5caddd3eb1e8)
+![image](https://github.com/user-attachments/assets/592942c9-d741-42e9-8546-42d259ba2b88)
 
 Drag-and-drop the XML file into the box and add the following information:
 * parentId: 1
