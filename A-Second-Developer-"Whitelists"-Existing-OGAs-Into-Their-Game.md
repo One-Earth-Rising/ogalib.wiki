@@ -18,6 +18,7 @@ To recap briefly, [AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) i
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <asset>
+  <string name="title" value="Brute Baddie"/>
   <scale x="5.0" y="5.0" z="5.0"/>
   <animation_map>
     <animation source_name="Jump02" dest_name="jump"/>
