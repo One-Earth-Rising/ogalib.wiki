@@ -29,15 +29,25 @@ To recap briefly, [AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) i
 </asset>
 ```
 
+Alongside the XML file, two pieces of information are required:
+* The primary/existing OGA's asset ID
+* A name for this XML asset
+
+Since this XML file is additional data to an existing asset, the ID of that asset is required.  Secondly a name will be required for this asset.  This name can be used inside the game code to appropriately load the asset.  In the fighting game scenario, Developer 2 will designate an existing OGA as validated when the additional data named "/FightingGameAsset" is present.
+
 With the above XML file saved, visit the [/AddAssetData/v1/](https://ogahub.com/API/Docs/AddAssetData/v1/) API doc page.
 
 ![image](https://github.com/user-attachments/assets/592942c9-d741-42e9-8546-42d259ba2b88)
 
 Drag-and-drop the XML file into the box and add the following information:
 * parentId: 1
-* name: FightingGameAsset
+* name: /FightingGameAsset
 
 ![image](https://github.com/user-attachments/assets/88c13d76-c29b-4034-bee3-4fd4920558f3)
+
+On success, this should be output:
+
+![image](https://github.com/user-attachments/assets/f7153588-dacb-4d8f-8fd6-8f7df47aa7e2)
 
 
 
