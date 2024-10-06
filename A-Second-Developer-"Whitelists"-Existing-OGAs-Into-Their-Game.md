@@ -13,7 +13,8 @@ Here are the OGA™Hub API functions that can be used to arrive at a solution.
 * [/AddAssetData/v1/](https://ogahub.com/API/Docs/AddAssetData/v1/)
 * [/GetPlayerWalletContent/v1/](https://ogahub.com/API/Docs/GetPlayerWalletContent/v1/)
 
-To recap briefly, [AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) is an API call which allows a game developer to upload a data file which is linked to an existing asset.  This is a way to amend the existing asset with additional data which can be used in a wide range of scenarios.  In this example, an XML file will be added to provide additional information that is useful to Developer 2's game.
+To recap briefly, [AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) is an API call which allows a game developer to upload a data file which is linked to an existing asset.  This is a way to amend the existing asset with additional data which can be used in a wide range of scenarios.  In this example, an XML file will be added to provide additional information that is useful to Developer 2's game.  The mere existence of this file also serves the purpose of "whitelisting" the primary asset to be used in their game.
+
 
 
 
