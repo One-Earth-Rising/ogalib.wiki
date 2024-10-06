@@ -9,4 +9,8 @@ To help visualize the scenario, pretend that Developer 1's game is a one-on-one 
 
 ## The Solution
 
+Here are the OGA™Hub API functions that can be used to arrive at a solution.
+* [/AddAssetData/v1/](https://ogahub.com/API/Docs/AddAssetData/v1/)
+* [/GetPlayerWalletContent/v1/](https://ogahub.com/API/Docs/GetPlayerWalletContent/v1/)
+
 
