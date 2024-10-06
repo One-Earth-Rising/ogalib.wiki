@@ -45,9 +45,13 @@ Drag-and-drop the XML file into the box and add the following information:
 
 ![image](https://github.com/user-attachments/assets/88c13d76-c29b-4034-bee3-4fd4920558f3)
 
-On success, this should be output:
+On success, the output should be similar to this (numeric IDs and filenames may differ):
 
 ![image](https://github.com/user-attachments/assets/f7153588-dacb-4d8f-8fd6-8f7df47aa7e2)
+
+At this point the scenario is facilitated.  The code in Developer 2's fighting game can call [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) with the id = 1 which is the primary asset identifier.  In the data manifest, there should be an item called "/FightingGameAsset" and values such as the URL to download the XML file.  If this file does NOT exist for an OGA in the player's wallet, then Developer 2's game will not proceed with downloading the asset and appending it to the fighter selection screen.
+
+** Player Wallet Query
 
 
 
