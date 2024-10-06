@@ -31,13 +31,13 @@ To recap briefly, [AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) i
 
 With the above XML file saved, visit the [/AddAssetData/v1/](https://ogahub.com/API/Docs/AddAssetData/v1/) API doc page.
 
-![image](https://github.com/user-attachments/assets/25c0fbd3-4174-445a-8b2e-732875c8a7a4)
+![image](https://github.com/user-attachments/assets/2d5b8535-c150-4b4a-a5e4-5caddd3eb1e8)
 
 Drag-and-drop the XML file into the box and add the following information:
 * parentId: 1
 * name: FightingGameAsset
 
-![image](https://github.com/user-attachments/assets/8b2cb612-c900-4ff1-81a2-275f38f187d2)
+![image](https://github.com/user-attachments/assets/88c13d76-c29b-4034-bee3-4fd4920558f3)
 
 
 
