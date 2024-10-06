@@ -49,9 +49,28 @@ On success, the output should be similar to this (numeric IDs and filenames may 
 
 ![image](https://github.com/user-attachments/assets/f7153588-dacb-4d8f-8fd6-8f7df47aa7e2)
 
-At this point the scenario is facilitated.  The code in Developer 2's fighting game can call [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) with the id = 1 which is the primary asset identifier.  In the data manifest, there should be an item called "/FightingGameAsset" and values such as the URL to download the XML file.  If this file does NOT exist for an OGA in the player's wallet, then Developer 2's game will not proceed with downloading the asset and appending it to the fighter selection screen.
+At this point the scenario is solved.  The code in Developer 2's fighting game can call [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) with the id = 1 which is the primary asset identifier.  In the data manifest, there should be an item called "/FightingGameAsset" and values such as the URL to download the XML file.  If this file does NOT exist for an OGA in the player's wallet, then Developer 2's game will not proceed with downloading the asset and appending it to the fighter selection screen.
 
-** Player Wallet Query
+## Player Wallet Query
+
+Even though an asset's data manifest can be queried via the [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) call, it is more practical to query the data manifest when a player's wallet contents are queried.  The [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetPlayerWalletContent/v1/) API call allows for parameters to download the metadata of the OGA as well as the added asset data manifest.  Inside this data manifest will be a reference to the XML file in this example.
+
+![image](https://github.com/user-attachments/assets/610dc890-68f6-4911-a2f9-999419af0959)
+
+Enter the following information to query a player's wallet along with OGA metadata and the added asset data manifest.
+* playerAccountId: 21448
+* getOGAData: ✅
+* getAssetDataManifest: ✅
+
+The content of the player's wallet will be downloaded, and within the JSON response will be the OGA metadata if it exists as well as the added asset data manifest.  In the output below, the focused area of output is the XML file entry.
+
+![image](https://github.com/user-attachments/assets/ef147804-03a8-4351-bd65-dbeceaf8cab6)
+
+## Player Wallet Content Filtering
+
+The question arises about what if a third game developer adds an asset in the same way as Developer 2 did, and also used the exact same filename.  This issue is addressed by displaying the added asset's "userId" field.  
+
+
 
 
 
