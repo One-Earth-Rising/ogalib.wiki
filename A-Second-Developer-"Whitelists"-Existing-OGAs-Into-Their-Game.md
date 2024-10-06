@@ -1,11 +1,11 @@
 This scenario describes how a secondary developer wants to allow validated OGAs into their game from an existing developer.
 
 The conditions for this scenario are as follows:
-* Developer 1 created OGAs.
-* Players of Developer 1's games have been awarded OGAs via Battlepass progress.
-* Developer 2 is external to Developer 1, but they want to allow specific OGAs from Developer 1 into their game.
+* Developer 1 created OGAs™.
+* Players of Developer 1's games have been awarded OGAs™ via Battlepass progress.
+* Developer 2 is external to Developer 1, but they want to allow specific OGAs™ from Developer 1 into their game.
 
-To help visualize the scenario, pretend that Developer 1's game is a one-on-one fighting game and the OGAs are additional fighter characters awarded to players.  Developer 2 is external to Developer 1, but they also develop fighting games.  However Developer 2 wants to allow only specific OGAs into their game that they validate to be compatible with their game engine.  Developer 2 also wants to provide additional data such as mapping information like character animation names and 3D model scale.
+To help visualize the scenario, pretend that Developer 1's game is a one-on-one fighting game and the OGAs™ are additional fighter characters awarded to players.  Developer 2 is external to Developer 1, but they also develop fighting games.  However Developer 2 wants to allow only specific OGAs™ into their game that they validate to be compatible with their game engine.  Developer 2 also wants to provide additional data such as mapping information like character animation names and 3D model scale.
 
 ## The Solution
 
@@ -30,10 +30,10 @@ To recap briefly, [AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) i
 ```
 
 Alongside the XML file, two pieces of information are required:
-* The primary/existing OGA's asset ID
+* The primary/existing OGA™ asset ID
 * A name for this XML asset
 
-Since this XML file is additional data to an existing asset, the ID of that asset is required.  Secondly a name will be required for this asset.  This name can be used inside the game code to appropriately load the asset.  In the fighting game scenario, Developer 2 will designate an existing OGA as validated when the additional data named "/FightingGameAsset" is present.
+Since this XML file is additional data to an existing asset, the ID of that asset is required.  Secondly a name will be required for this asset.  This name can be used inside the game code to appropriately load the asset.  In the fighting game scenario, Developer 2 will designate an existing OGA™ as validated when the additional data named "/FightingGameAsset" is present.
 
 With the above XML file saved, visit the [/AddAssetData/v1/](https://ogahub.com/API/Docs/AddAssetData/v1/) API doc page.
 
@@ -49,26 +49,29 @@ On success, the output should be similar to this (numeric IDs and filenames may 
 
 ![image](https://github.com/user-attachments/assets/f7153588-dacb-4d8f-8fd6-8f7df47aa7e2)
 
-At this point the scenario is solved.  The code in Developer 2's fighting game can call [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) with the id = 1 which is the primary asset identifier.  In the data manifest, there should be an item called "/FightingGameAsset" and values such as the URL to download the XML file.  If this file does NOT exist for an OGA in the player's wallet, then Developer 2's game will not proceed with downloading the asset and appending it to the fighter selection screen.
+At this point the scenario is solved.  The code in Developer 2's fighting game can call [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) with the id = 1 which is the primary asset identifier.  In the data manifest, there should be an item called "/FightingGameAsset" and values such as the URL to download the XML file.  If this file does NOT exist for an OGA™ in the player's wallet, then Developer 2's game will not proceed with downloading the asset and appending it to the fighter selection screen.
 
 ## Player Wallet Query
 
-Even though an asset's data manifest can be queried via the [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) call, it is more practical to query the data manifest when a player's wallet contents are queried.  The [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetPlayerWalletContent/v1/) API call allows for parameters to download the metadata of the OGA as well as the added asset data manifest.  Inside this data manifest will be a reference to the XML file in this example.
+Even though an asset's data manifest can be queried via the [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetAssetDataManifest/v1/) call, it is more practical to query the data manifest when a player's wallet contents are queried.  The [/GetAssetDataManifest/v1/](https://ogahub.com/API/Docs/GetPlayerWalletContent/v1/) API call allows for parameters to download the metadata of the OGA™ as well as the added asset data manifest.  Inside this data manifest will be a reference to the XML file in this example.
 
 ![image](https://github.com/user-attachments/assets/610dc890-68f6-4911-a2f9-999419af0959)
 
-Enter the following information to query a player's wallet along with OGA metadata and the added asset data manifest.
+Enter the following information to query a player's wallet along with OGA™ metadata and the added asset data manifest.
 * playerAccountId: 21448
 * getOGAData: ✅
 * getAssetDataManifest: ✅
 
-The content of the player's wallet will be downloaded, and within the JSON response will be the OGA metadata if it exists as well as the added asset data manifest.  In the output below, the focused area of output is the XML file entry.
+The content of the player's wallet will be downloaded, and within the JSON response will be the OGA™ metadata if it exists as well as the added asset data manifest.  In the output below, the focused area of output is the XML file entry.
 
-![image](https://github.com/user-attachments/assets/ef147804-03a8-4351-bd65-dbeceaf8cab6)
+![image](https://github.com/user-attachments/assets/a5ae4774-fd05-47ff-adb8-e1590330ee3f)
 
 ## Player Wallet Content Filtering
 
-The question arises about what if a third game developer adds an asset in the same way as Developer 2 did, and also used the exact same filename.  This issue is addressed by displaying the added asset's "userId" field.  
+The question arises about what if a third game developer adds an asset in the same way as Developer 2 did, and also used the exact same filename.  This issue is addressed by displaying the added asset's "userId" field.  Every developer's OGA™Hub account has an ID that can be found in the Account page under Settings.  This user ID can be used in filtering the player wallet query response.
+
+A player's wallet could potentially contain thousands of OGAs™ as well as hundreds of additional asset files associated with them.  This is why there are filtering opportunities when querying the player's wallet.  The "assetDataManifestFilterUserId" allows for the filtering of the data manifest that were added by a specific OGA™Hub account.  It is likely that only the current developer's additional assets are relevant to a game, so this field can be used to fetch only the desired asset files.
+
 
 
 
