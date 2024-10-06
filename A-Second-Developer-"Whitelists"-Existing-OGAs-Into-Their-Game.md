@@ -45,6 +45,8 @@ Drag-and-drop the XML file into the box and add the following information:
 
 ![image](https://github.com/user-attachments/assets/88c13d76-c29b-4034-bee3-4fd4920558f3)
 
+![image](https://github.com/user-attachments/assets/0ed80fa9-9f1d-43b3-b4cf-352f01c8af24)
+
 On success, the output should be similar to this (numeric IDs and filenames may differ):
 
 ![image](https://github.com/user-attachments/assets/f7153588-dacb-4d8f-8fd6-8f7df47aa7e2)
