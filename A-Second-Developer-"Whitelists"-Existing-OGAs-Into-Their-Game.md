@@ -64,8 +64,6 @@ Enter the following information to query a player's wallet along with OGA™ met
 
 The content of the player's wallet will be downloaded, and within the JSON response will be the OGA™ metadata if it exists as well as the added asset data manifest.  In the output below, the focused area of output is the XML file entry.
 
-![image](https://github.com/user-attachments/assets/a5ae4774-fd05-47ff-adb8-e1590330ee3f)
-
 ![image](https://github.com/user-attachments/assets/0af62702-08e4-49a5-a459-70d0560992fe)
 
 ## Player Wallet Content Filtering
