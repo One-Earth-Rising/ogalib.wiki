@@ -66,6 +66,8 @@ The content of the player's wallet will be downloaded, and within the JSON respo
 
 ![image](https://github.com/user-attachments/assets/a5ae4774-fd05-47ff-adb8-e1590330ee3f)
 
+![image](https://github.com/user-attachments/assets/0af62702-08e4-49a5-a459-70d0560992fe)
+
 ## Player Wallet Content Filtering
 
 The question arises about what if a third game developer adds an asset in the same way as Developer 2 did, and also used the exact same filename.  This issue is addressed by displaying the added asset's "userId" field.  Every developer's OGA™Hub account has an ID that can be found in the Account page under Settings.  This user ID can be used in filtering the player wallet query response.
