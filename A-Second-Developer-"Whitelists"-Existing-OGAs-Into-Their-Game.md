@@ -16,9 +16,15 @@ Here are the OGA™Hub API functions that can be used to arrive at a solution.
 To recap briefly, [AddAssetData](https://ogahub.com/API/Docs/AddAssetData/v1/) is an API call which allows a game developer to upload a data file which is linked to an existing asset.  This is a way to amend the existing asset with additional data which can be used in a wide range of scenarios.  In this example, an XML file will be added to provide additional information that is useful to Developer 2's game.  The mere existence of this file also serves the purpose of "whitelisting" the primary asset to be used in their game.
 
 ```xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <asset>
   <scale x="5.0" y="5.0" z="5.0"/>
+  <animation_map>
+    <animation source_name="Jump02" dest_name="jump"/>
+    <animation source_name="_Attack_Forward" dest_name="punch"/>
+    <animation source_name="_Attack_Power05" dest_name="punchUltimate"/>
+    <animation source_name="__crouch_down__" dest_name="duck"/>
+  </animation_map>
 </asset>
 ```
 
