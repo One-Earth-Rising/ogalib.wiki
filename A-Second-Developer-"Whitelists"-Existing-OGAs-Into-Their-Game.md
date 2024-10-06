@@ -70,11 +70,6 @@ The content of the player's wallet will be downloaded, and within the JSON respo
 
 The question arises about what if a third game developer adds an asset in the same way as Developer 2 did, and also used the exact same filename.  This issue is addressed by displaying the added asset's "userId" field.  Every developer's OGA™Hub account has an ID that can be found in the Account page under Settings.  This user ID can be used in filtering the player wallet query response.
 
+![image](https://github.com/user-attachments/assets/3a7689fd-7dbc-409d-8687-34873198b142)
+
 A player's wallet could potentially contain thousands of OGAs™ as well as hundreds of additional asset files associated with them.  This is why there are filtering opportunities when querying the player's wallet.  The "assetDataManifestFilterUserId" allows for the filtering of the data manifest that were added by a specific OGA™Hub account.  It is likely that only the current developer's additional assets are relevant to a game, so this field can be used to fetch only the desired asset files.
-
-
-
-
-
-
-
