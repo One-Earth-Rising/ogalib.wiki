@@ -15,13 +15,13 @@ import requests
 
 APIGenerateNFTPlus = 'https://ogahub.com/API/GenerateNFTPlus/v1/'
 
-files = []
-fileInfo = []
+def main():
+  files = []
+  fileInfo = []
 
-files.append(('file[]', open('container.png', 'rb')))
-fileInfo.append({})
+  files.append(('file[]', open('container.png', 'rb')))
+  fileInfo.append({})
 
-if True:
   for walkRoot, walkDirs, walkFiles in os.walk('files', topdown = True):
     for name in walkFiles:
       fullPath = os.path.join(walkRoot, name)    
@@ -49,6 +49,9 @@ if True:
           'compression': compression,
         })
 
-r = requests.post(APIGenerateNFTPlus, files = files, data = {'fileInfo': json.dumps(fileInfo)})
-print(r.content)
+  r = requests.post(APIGenerateNFTPlus, files = files, data = {'fileInfo': json.dumps(fileInfo)})
+  print(r.content)
+
+if __name__ == '__main__':
+  main()
 ```
