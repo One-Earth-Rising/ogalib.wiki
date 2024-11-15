@@ -14,6 +14,5 @@ Get started with developing OGAs™ by visiting the following wiki pages.
 * [[A Second Developer "Whitelists" Existing OGAs Into Their Game]]
 
 ## Tools
-* [[Generate NFT+ Python Script]]
 * [[Generate OGA Python Script]]
 
