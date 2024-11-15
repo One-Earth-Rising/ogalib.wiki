@@ -8,7 +8,8 @@ To get started, place your PNG container and asset files into a folder.  Name th
 
 ## generate-oga.py
 
-```import os, stat
+```
+import os, stat
 import json
 import requests
 
