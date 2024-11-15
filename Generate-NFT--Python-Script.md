@@ -26,7 +26,7 @@ def main():
     for name in walkFiles:
       fullPath = os.path.join(walkRoot, name)    
       info = os.stat(fullPath)
-      if not (info.st_file_attributes & (stat.FILE_ATTRIBUTE_SYSTEM | stat.FILE_ATTRIBUTE_HIDDEN)):
+      if (info.st_file_attributes & (stat.FILE_ATTRIBUTE_SYSTEM | stat.FILE_ATTRIBUTE_HIDDEN)) == 0:
         path = fullPath.lstrip('files').replace('\\', '/')
         name, ext = os.path.splitext(path)
         ext = ext.lower()
