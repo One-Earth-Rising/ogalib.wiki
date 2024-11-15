@@ -15,3 +15,5 @@ Get started with developing OGAs™ by visiting the following wiki pages.
 
 ## Tools
 * [[Generate NFT+ Python Script]]
+* [[Generate OGA Python Script]]
+
